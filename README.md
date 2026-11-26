@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task Manager – Full Stack
 
 A task-management application with user registration/login, JWT authentication, CRUD tasks, task status, priority, category, due dates, search/filter, and a dashboard summary.
@@ -58,3 +59,6 @@ All task endpoints require `Authorization: Bearer <JWT>`. Each task is scoped to
 
 ## Important
 This is a starter project generated for local learning. Before publishing/deploying, replace the development JWT secret, configure production database credentials, add stronger error handling and tests, and review security/CORS settings. It has not been run in your local environment yet.
+=======
+# TaskFloww
+>>>>>>> c291039eabcb2432eefa02e900dc8cbfcd27d328
